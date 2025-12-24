@@ -1,5 +1,7 @@
 # Henry - Telegram Speech-to-Text Bot
 
+**🇩🇪 Deutsche Version** | **[🇬🇧 English Version](README.en.md)**
+
 Ein Telegram-Bot, der automatisch Sprachnachrichten in Text transkribiert. Nutzt OpenAI Whisper für hochwertige Transkriptionen.
 
 ## Features
@@ -22,7 +24,7 @@ Ein Telegram-Bot, der automatisch Sprachnachrichten in Text transkribiert. Nutzt
 ### 1. Repository klonen
 
 ```bash
-git clone https://github.com/yourusername/telegram-stt.git
+git clone https://github.com/B0rbor4d/telegram-stt.git
 cd telegram-stt
 ```
 
