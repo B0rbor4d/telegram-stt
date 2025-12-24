@@ -1,0 +1,14 @@
+services:
+  telegram-bot:
+    build: .
+    environment:
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - WHISPER_MODEL=${WHISPER_MODEL:-medium}   # Options: tiny, small, medium, large (default: medium)
+      - CHANNEL_IDS=${CHANNEL_IDS:-}             # Comma-separated list of channel/group IDs for startup greeting
+    volumes:
+      - ./data:/app/data                          # Optional: Persist temporary audio files
+    restart: unless-stopped                      # Auto-restart on failure
+
+# Optional: Redis for async processing (if you scale later)
+  redis:
+    image: redis:alpine
